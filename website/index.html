@@ -21,6 +21,7 @@
       <span></span><span></span><span></span>
     </button>
     <nav id="nav-links" class="nav-links" aria-label="Main">
+      <a href="#voice">Voice</a>
       <a href="#features">Features</a>
       <a href="#offline">Offline</a>
       <a href="#invoicing">Invoicing</a>
@@ -38,12 +39,13 @@
       <div class="hero-copy">
         <p class="eyebrow">Built for carpenters and contractors</p>
         <h1>Your hours, costs and invoices. <span class="accent">Even in the basement.</span></h1>
-        <p class="lead">SiteLedger tracks time, expenses and mileage for you and your crew, and turns the hours into invoices. It keeps working on a phone with no signal and syncs when you're back in range.</p>
+        <p class="lead">SiteLedger tracks time, expenses and mileage for you and your crew, and turns the hours into invoices. Log your day by just saying it out loud. And it keeps working on a phone with no signal.</p>
         <div class="hero-actions">
           <a class="btn" data-app-link href="#contact">Open SiteLedger</a>
-          <a class="btn btn-ghost" href="#features">See the features</a>
+          <a class="btn btn-ghost" href="#voice">Hear how voice works</a>
         </div>
         <ul class="hero-points">
+          <li>Log hours by voice</li>
           <li>Works offline</li>
           <li>Installs on iPhone and Android</li>
           <li>QuickBooks Online optional</li>
@@ -72,8 +74,80 @@
             <div class="ph-bar"><span>Oak St deck</span><i style="width:61%;background:#3BB273"></i></div>
             <div class="ph-bar"><span>Basement suite</span><i style="width:38%;background:#A23B72"></i></div>
           </div>
+          <div class="ph-voice"><span class="ph-mic"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>Tap and say what you did today</div>
           <div class="ph-tabs"><span class="on">Clock</span><span>Calendar</span><span>Jobs</span><span>Reports</span></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section id="voice" class="section voice">
+    <div class="wrap">
+      <div class="voice-head">
+        <p class="eyebrow">AI voice entry</p>
+        <h2>Don't type your timesheet. Say it.</h2>
+        <p class="section-lead">Hands full, gloves on, sitting in the truck at the end of the day? Tap the mic and talk the way you'd tell your partner how the day went. SiteLedger turns it into time entries on the right jobs, ready for you to check.</p>
+      </div>
+
+      <div class="voice-demo">
+        <div class="vd-memo">
+          <div class="vd-rec">
+            <span class="vd-mic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+            <div class="vd-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="vd-time">0:14</span>
+          </div>
+          <blockquote>"Seven to three-thirty at Henderson, framed the pantry wall. Then an hour and a half at Oak Street measuring for the deck."</blockquote>
+        </div>
+
+        <div class="vd-arrow" aria-hidden="true">→</div>
+
+        <div class="vd-drafts">
+          <p class="vd-label">2 drafts to review</p>
+          <div class="vd-entry">
+            <div class="vd-job"><span class="swatch" style="background:#2E86AB"></span>Henderson kitchen reno <span class="conf conf-hi">High confidence</span></div>
+            <div class="vd-meta"><span>Today</span><span>7:00 – 15:30</span><span>8.5 h</span></div>
+            <div class="vd-note">Framed the pantry wall</div>
+          </div>
+          <div class="vd-entry">
+            <div class="vd-job"><span class="swatch" style="background:#3BB273"></span>Oak St deck <span class="conf conf-lo">Low confidence</span></div>
+            <div class="vd-meta"><span>Today</span><span>8:00 – 9:30</span><span>1.5 h</span></div>
+            <div class="vd-note">Measuring for the deck</div>
+            <div class="vd-assume">Only a duration was stated, so 08:00–09:30 was used.</div>
+          </div>
+        </div>
+      </div>
+      <p class="vd-caption">Example memo and drafts, for illustration.</p>
+
+      <div class="voice-points">
+        <div>
+          <h3>Several jobs in one go</h3>
+          <p>One memo of up to 90 seconds can cover a whole day across different jobs. Each block of time becomes its own entry.</p>
+        </div>
+        <div>
+          <h3>Knows your jobs</h3>
+          <p>It matches what you say against your active jobs and customers, by name or by address, so "Oak Street" lands on the right job.</p>
+        </div>
+        <div>
+          <h3>You stay in charge</h3>
+          <p>Nothing is saved until you look it over. Each field shows how sure it is, anything it assumed, and the transcript of what you said.</p>
+        </div>
+        <div>
+          <h3>Never makes up hours</h3>
+          <p>It only logs the hours you said. Give it just a length of time and it tells you which start time it filled in, so you can fix it.</p>
+        </div>
+      </div>
+
+      <div class="voice-invoice">
+        <div>
+          <h3>Ask it to invoice, too</h3>
+          <p>Say <q>bill 453 East Kings for last week</q> and the invoice screen opens with the customer, job and dates already picked. Saying "I'll invoice later" in a time memo won't set one off by mistake.</p>
+        </div>
+        <ul class="vd-small">
+          <li>Voice needs a connection. Typing an entry works offline.</li>
+          <li>Recordings and transcripts aren't kept once your draft comes back.</li>
+          <li>Can't talk right now? Type a quick note instead and fill in the job and times yourself.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -86,6 +160,11 @@
       <p class="section-lead">Clock in on the job, log the receipt at the lumber yard, record the drive, and bill it at the end of the week, all in one app.</p>
 
       <div class="grid">
+        <a class="feature feature-hl" href="#voice">
+          <div class="icon">🎙</div>
+          <h3>Voice entry</h3>
+          <p>Talk through your day and SiteLedger fills in the hours, jobs and notes. You check, then save. <b>See how it works ↑</b></p>
+        </a>
         <article class="feature">
           <div class="icon">⏱</div>
           <h3>Clock in and out</h3>
@@ -130,11 +209,6 @@
           <div class="icon">📊</div>
           <h3>Reports and CSV</h3>
           <p>Billable, wages, expenses and gross margin for any date range, plus crew hours. Export to CSV for your bookkeeper.</p>
-        </article>
-        <article class="feature">
-          <div class="icon">🎙</div>
-          <h3>Voice entry</h3>
-          <p>Say "worked 8 hours on the Smith job" and SiteLedger drafts the entry for you to check before it's saved. Or ask it to prepare an invoice.</p>
         </article>
         <article class="feature">
           <div class="icon">🏠</div>
