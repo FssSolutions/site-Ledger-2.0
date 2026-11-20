@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#E8651A" />
+<meta name="description" content="SiteLedger tracks time, expenses, mileage and invoices for small contracting crews, and keeps working on a phone with no signal." />
+<title>SiteLedger · Time, expenses and invoicing for contractors</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="SiteLedger home">Site<span>Ledger</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav-links" class="nav-links" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#offline">Offline</a>
+      <a href="#invoicing">Invoicing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-sm" data-app-link href="#contact">Open the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Built for carpenters and contractors</p>
+        <h1>Your hours, costs and invoices. <span class="accent">Even in the basement.</span></h1>
+        <p class="lead">SiteLedger tracks time, expenses and mileage for you and your crew, and turns the hours into invoices. It keeps working on a phone with no signal and syncs when you're back in range.</p>
+        <div class="hero-actions">
+          <a class="btn" data-app-link href="#contact">Open SiteLedger</a>
+          <a class="btn btn-ghost" href="#features">See the features</a>
+        </div>
+        <ul class="hero-points">
+          <li>Works offline</li>
+          <li>Installs on iPhone and Android</li>
+          <li>QuickBooks Online optional</li>
+        </ul>
+      </div>
+
+      <div class="phone" aria-hidden="true">
+        <div class="phone-screen">
+          <div class="ph-status"><span class="dot dot-amber"></span> Saved on this device · 3 waiting to sync</div>
+          <div class="ph-card ph-active">
+            <div class="ph-label">Clocked in</div>
+            <div class="ph-job"><span class="swatch" style="background:#2E86AB"></span>Henderson kitchen reno</div>
+            <div class="ph-timer">04:12:37</div>
+            <div class="ph-buttons">
+              <span class="ph-btn ph-btn-soft">Take a break</span>
+              <span class="ph-btn">Clock out</span>
+            </div>
+          </div>
+          <div class="ph-row">
+            <div class="ph-card ph-stat"><div class="ph-label">Today</div><div class="ph-num">6h 40m</div></div>
+            <div class="ph-card ph-stat"><div class="ph-label">This week</div><div class="ph-num">31h 15m</div></div>
+          </div>
+          <div class="ph-card">
+            <div class="ph-label">Top jobs this month</div>
+            <div class="ph-bar"><span>Henderson</span><i style="width:92%;background:#2E86AB"></i></div>
+            <div class="ph-bar"><span>Oak St deck</span><i style="width:61%;background:#3BB273"></i></div>
+            <div class="ph-bar"><span>Basement suite</span><i style="width:38%;background:#A23B72"></i></div>
+          </div>
+          <div class="ph-tabs"><span class="on">Clock</span><span>Calendar</span><span>Jobs</span><span>Reports</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="wrap">
+      <p class="eyebrow">Features</p>
+      <h2>Everything a small crew tracks in a week</h2>
+      <p class="section-lead">Clock in on the job, log the receipt at the lumber yard, record the drive, and bill it at the end of the week, all in one app.</p>
+
+      <div class="grid">
+        <article class="feature">
+          <div class="icon">⏱</div>
+          <h3>Clock in and out</h3>
+          <p>Pick a job, start the timer, clock out when you're done. Forgot to clock in? Add or edit hours afterwards, including overnight shifts.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">☕</div>
+          <h3>Break timer</h3>
+          <p>Pause for lunch and the work clock stops. Break time is kept separately from your real start and end times, and survives a refresh.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">📅</div>
+          <h3>Calendar</h3>
+          <p>See every day's hours at a glance, by job colour. Tap a day to add a session or review who worked where.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🏗</div>
+          <h3>Jobs and customers</h3>
+          <p>Jobs with addresses, colours, a customer rate, and an Active, Complete or Archived status. Hourly or fixed-price per day.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">👷</div>
+          <h3>Crew and profit</h3>
+          <p>Track each crew member's hours at their own wage. Reports show what you billed, what the labour cost and the margin on each person.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">⚠️</div>
+          <h3>Overtime flags</h3>
+          <p>Daily (over 8 h) and weekly (over 44 h) overtime is flagged per worker, live on the clock and in reports, using BC thresholds.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🧾</div>
+          <h3>Expenses</h3>
+          <p>Log materials, tools, fuel and subcontractors against a job. Reports put expenses next to billable hours and wages.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🚚</div>
+          <h3>Mileage log</h3>
+          <p>Record trips with a round-trip toggle. See an estimate at the CRA tiered per-km allowance, with a business-use record to back your claim.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">📊</div>
+          <h3>Reports and CSV</h3>
+          <p>Billable, wages, expenses and gross margin for any date range, plus crew hours. Export to CSV for your bookkeeper.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🎙</div>
+          <h3>Voice entry</h3>
+          <p>Say "worked 8 hours on the Smith job" and SiteLedger drafts the entry for you to check before it's saved. Or ask it to prepare an invoice.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🏠</div>
+          <h3>Dashboard</h3>
+          <p>Today's and this week's hours, the running clock, your busiest jobs this month and what's still unbilled.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🎨</div>
+          <h3>Your company, your brand</h3>
+          <p>Company name, logo, GST and WorkSafeBC numbers go on your invoices. Pick an accent colour for the app.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offline -->
+  <section id="offline" class="section section-dark">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Offline first</p>
+        <h2>No signal in the crawlspace? Keep working.</h2>
+        <p class="section-lead">Every change is saved on your phone first. Clock in, edit hours, log expenses and trips with no connection at all. When you're back in range, SiteLedger syncs on its own.</p>
+        <ul class="checks">
+          <li>Clocking in and out offline becomes one session, not two.</li>
+          <li>Retries never create duplicates.</li>
+          <li>If the same record changed in two places, you're asked instead of one silently overwriting the other.</li>
+          <li>Unsynced work stays with the account that made it, even if someone else signs in on the phone.</li>
+        </ul>
+      </div>
+      <div class="status-list" aria-label="Sync status banner states">
+        <p class="status-title">The banner always tells you where your work is</p>
+        <div class="status"><span class="dot dot-grey"></span><div><b>Saved on this device</b><small>No connection yet. Your work is safe on the phone.</small></div></div>
+        <div class="status"><span class="dot dot-amber"></span><div><b>Waiting to sync</b><small>Changes are queued and will upload when you're online.</small></div></div>
+        <div class="status"><span class="dot dot-blue"></span><div><b>Syncing</b><small>Uploading your changes now.</small></div></div>
+        <div class="status"><span class="dot dot-red"></span><div><b>Needs attention</b><small>Something couldn't be saved. Tap to see what and fix it.</small></div></div>
+        <div class="status"><span class="dot dot-green"></span><div><b>Synced</b><small>Everything is backed up.</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Invoicing -->
+  <section id="invoicing" class="section">
+    <div class="wrap">
+      <p class="eyebrow">Invoicing</p>
+      <h2>Turn hours into invoices, and never bill them twice</h2>
+      <p class="section-lead">Invoices use each job's customer rate, not your crew's wages: 8 hours at $65 is $520, whoever did the work. Once hours are on an invoice they're marked billed.</p>
+
+      <div class="cards-2">
+        <article class="panel">
+          <h3>PDF invoices</h3>
+          <p>Choose a customer, job and date range and get a clean PDF with your logo, company details and GST at the rate you set. Saved invoices stay in your history with a paid or unpaid toggle.</p>
+          <div class="mock-invoice" aria-hidden="true">
+            <div class="mi-head"><b>INVOICE</b><span>Henderson kitchen reno</span></div>
+            <div class="mi-line"><span>Nov 17 · 8.0 h × $65.00</span><span>$520.00</span></div>
+            <div class="mi-line"><span>Nov 18 · 7.5 h × $65.00</span><span>$487.50</span></div>
+            <div class="mi-line"><span>Nov 19 · 8.0 h × $65.00</span><span>$520.00</span></div>
+            <div class="mi-line mi-sub"><span>GST 5%</span><span>$76.38</span></div>
+            <div class="mi-line mi-total"><span>Total</span><span>$1,603.88</span></div>
+          </div>
+        </article>
+        <article class="panel">
+          <h3>QuickBooks Online <span class="tag">Optional</span></h3>
+          <p>Connect QuickBooks and the invoice screen creates the invoice there and marks the hours billed in one step. QuickBooks numbers it and works out the tax.</p>
+          <ul class="checks checks-dark">
+            <li>Customers are matched by name, or added if they're new.</li>
+            <li>No connection? The hours are still billed and the invoice shows <em>Not in QuickBooks yet</em> with a Retry button that never makes a second copy.</li>
+            <li>Deleting an invoice here voids it in QuickBooks so the two stay in step.</li>
+            <li>Prefer to do it yourself? Record a hand-made invoice so the hours aren't billed twice.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Install -->
+  <section class="section section-tint">
+    <div class="wrap">
+      <p class="eyebrow">Get started</p>
+      <h2>On your phone in a minute</h2>
+      <ol class="steps">
+        <li><span>1</span><div><h3>Open SiteLedger</h3><p>Open the app in Safari on iPhone or Chrome on Android, and create an account with your email.</p></div></li>
+        <li><span>2</span><div><h3>Add it to your home screen</h3><p>Use "Add to Home Screen" and it opens like any other app, full screen, and keeps working offline.</p></div></li>
+        <li><span>3</span><div><h3>Add a job and clock in</h3><p>Set up your first job with its rate, add your crew if you have one, and start the clock.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Security -->
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Your data</p>
+        <h2>Your records are yours</h2>
+        <p class="section-lead">Each account can only see its own jobs, hours, customers and invoices. That's enforced by the database itself, not just the app.</p>
+      </div>
+      <ul class="checks">
+        <li>Signing out asks before removing anything that hasn't synced, and clears the synced copy from the phone.</li>
+        <li>QuickBooks access is stored encrypted on the server and never reaches your phone.</li>
+        <li>Voice recordings and transcripts aren't kept after your entry is returned.</li>
+        <li>CSV exports are made safe to open in a spreadsheet.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section section-tint">
+    <div class="wrap narrow">
+      <p class="eyebrow">FAQ</p>
+      <h2>Questions</h2>
+      <details>
+        <summary>Do I need an app store?</summary>
+        <p>No. SiteLedger is a web app you add to your home screen. It installs from the browser on iPhone and Android, works offline, and updates itself when you're ready.</p>
+      </details>
+      <details>
+        <summary>What happens if I clock in with no signal?</summary>
+        <p>The clock-in is saved on your phone straight away and the timer runs as normal. It syncs the next time you have a connection. The banner at the top shows what's still waiting.</p>
+      </details>
+      <details>
+        <summary>Do I have to use QuickBooks?</summary>
+        <p>No. You can make PDF invoices in SiteLedger without connecting anything. If you don't connect QuickBooks, you won't see any QuickBooks options in the app.</p>
+      </details>
+      <details>
+        <summary>Is the mileage figure my tax deduction?</summary>
+        <p>No. It's an estimate at the CRA reasonable per-km allowance, for reference. Self-employed vehicle expenses are claimed from actual costs times business-use percentage, and the mileage log is the business-use record that supports that. Check with your accountant.</p>
+      </details>
+      <details>
+        <summary>Will it remind me to clock out?</summary>
+        <p>There's a clock-out reminder, but it only shows while the app is open on screen. It isn't a push notification.</p>
+      </details>
+      <details>
+        <summary>Does SiteLedger get paid status from QuickBooks?</summary>
+        <p>Not yet. Paid and unpaid is a toggle you set in SiteLedger for now.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="section cta">
+    <div class="wrap narrow center">
+      <h2>Spend less time on paperwork.</h2>
+      <p class="section-lead">Questions, or want to try SiteLedger with your crew? Get in touch.</p>
+      <div class="hero-actions center">
+        <a class="btn" data-app-link href="mailto:riley@fsssolutions.ca?subject=SiteLedger">Open SiteLedger</a>
+        <a class="btn btn-ghost" href="mailto:riley@fsssolutions.ca?subject=SiteLedger%20question">Email us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a class="brand" href="#top">Site<span>Ledger</span></a>
+      <p>Made by FSS Solutions in British Columbia, Canada.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a data-app-path="/privacy.html" href="#contact">Privacy</a>
+      <a data-app-path="/terms.html" href="#contact">Terms</a>
+      <a href="mailto:riley@fsssolutions.ca?subject=SiteLedger%20support">Support</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
